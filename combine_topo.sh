@@ -137,7 +137,7 @@ awk \
 {
     print
 
-    if ($0 == "#include \"" prot "\"") {
+    if ($0 == "#include \"posre.itp\"") {
 
         print ""
 
