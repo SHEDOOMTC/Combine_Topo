@@ -138,6 +138,7 @@ awk \
     print
 
     if ($0 == "#include \"posre.itp\"") {
+        print "#endif"
 
         print ""
 
@@ -149,7 +150,6 @@ awk \
         print "; Ligand position restraints"
         print "#ifdef POSRES_LIG"
         print "#include \"" posre "\""
-        print "#endif"
     }
 }
 ' "$TOP_OUT" > tmp && mv tmp "$TOP_OUT"
